@@ -36,6 +36,19 @@ My work ranges from Java and Spring Boot applications to full-stack products, da
 
 ---
 
+## 🧭 Explore My Work
+
+| Area                      | Repository / Resource                                                                               |
+| ------------------------- | --------------------------------------------------------------------------------------------------- |
+| 💻 DSA & Problem Solving  | [DSA-Java-Practice](https://github.com/priyanshuranjan02/DSA-Java-Practice)                         |
+| 📊 Data Analytics         | [Aadhaar Insights](https://github.com/priyanshuranjan02/Aadhaar-Insights-Analytics-Platform)        |
+| 🤖 AI & Machine Learning  | [Customer Churn Prediction](https://github.com/priyanshuranjan02/Customer-Churn-Prediction-Project) |
+| 🌐 Full-Stack Development | [Swayam Saarthi](https://github.com/priyanshuranjan02/Swayam-Saarthi)                               |
+| 🏥 Applied AI             | [AI HealthBot](https://github.com/priyanshuranjan02/AI-HealthBot-Companion)                         |
+| 🌍 Portfolio              | [Visit My Portfolio](https://priyanshu02-portfolio.vercel.app/)                                     |
+
+---
+
 ## 🚀 Featured Projects
 
 ### 1. Aadhaar Insights — Public Data Analytics Platform
@@ -184,29 +197,25 @@ Completed an internship in the Artificial Intelligence and Machine Learning doma
 
 ---
 
-## 📈 GitHub Analytics
+<h2 align="center">📈 GitHub Analytics</h2>
 
-<div align="center">
-  <img src="https://github-readme-stats-eight-sigma-62.vercel.app/api?username=priyanshuranjan02&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub statistics"/>
-  <img src="https://github-readme-streak-stats-opal-eight-99.vercel.app/?user=priyanshuranjan02&theme=tokyonight&hide_border=true" height="165" alt="GitHub contribution streak"/>
-  <br/>
-  <img src="https://github-readme-stats-eight-sigma-62.vercel.app/api/top-langs?username=priyanshuranjan02&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" height="165" alt="Most used languages"/>
-  <br/>
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=priyanshuranjan02&theme=react-dark&hide_border=true&area=true&custom_title=Contribution%20Activity" width="100%" alt="GitHub contribution graph"/>
-</div>
+<p align="center">
+  <img src="https://github-readme-stats-priyanshu.vercel.app/api?username=priyanshuranjan02&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub Statistics"/>
+  <img src="https://github-readme-streak-priyanshu.vercel.app/?user=priyanshuranjan02&theme=tokyonight&hide_border=true&timezone=Asia%2FKolkata" height="165" alt="GitHub Streak"/>
+</p>
 
-<sub>GitHub language cards reflect repository composition and are not a measure of proficiency. Stats and activity cards are generated dynamically by their respective services.</sub>
+<p align="center">
+  <img src="https://github-readme-stats-priyanshu.vercel.app/api/top-langs/?username=priyanshuranjan02&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" height="165" alt="Top Languages"/>
+</p>
 
 ---
 
 ## 💻 Competitive Programming
 
-<p>
-  <a href="https://leetcode.com/u/priyanshuranjan02/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=111827" alt="LeetCode"/></a>
-  <a href="https://codeforces.com/profile/priyanshu0210"><img src="https://img.shields.io/badge/Codeforces-1F8ACB?style=flat-square&logo=codeforces&logoColor=white" alt="Codeforces"/></a>
-  <a href="https://www.codechef.com/users/mr_multitasker"><img src="https://img.shields.io/badge/CodeChef-5B4638?style=flat-square&logo=codechef&logoColor=white" alt="CodeChef"/></a>
-  <a href="https://www.hackerrank.com/profile/ranjanpriyanshu6"><img src="https://img.shields.io/badge/HackerRank-2EC866?style=flat-square&logo=hackerrank&logoColor=white" alt="HackerRank"/></a>
-</p>
+<p><a href="https://leetcode.com/u/priyanshuranjan02/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=111827" alt="LeetCode"/></a>   
+  <a href="https://codeforces.com/profile/priyanshu0210"><img src="https://img.shields.io/badge/Codeforces-1F8ACB?style=flat-square&logo=codeforces&logoColor=white" alt="Codeforces"/></a>   
+  <a href="https://www.codechef.com/users/mr_multitasker"><img src="https://img.shields.io/badge/CodeChef-5B4638?style=flat-square&logo=codechef&logoColor=white" alt="CodeChef"/></a>   
+  <a href="https://www.hackerrank.com/profile/ranjanpriyanshu6"><img src="https://img.shields.io/badge/HackerRank-2EC866?style=flat-square&logo=hackerrank&logoColor=white" alt="HackerRank"/></a> </p>
 
 ---
 
